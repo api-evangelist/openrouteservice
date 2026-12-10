@@ -99,15 +99,31 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Openrouteservice Agentic Access](https://apis.io/agentic-access/openrouteservice/openrouteservice-agentic-access/)
+- [OpenRouteService Agentic Access](https://apis.io/agentic-access/openrouteservice/openrouteservice-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (19)
 
 The data models the API reads and writes.
 
 - [OpenRouteService Directions Request](https://apis.io/schemas/openrouteservice/openrouteservice-directions-request/)
+- [ElevationLineRequest](https://apis.io/schemas/openrouteservice/openrouteservice-elevation-line-request/)
+- [ElevationPointRequest](https://apis.io/schemas/openrouteservice/openrouteservice-elevation-point-request/)
+- [ElevationResponse](https://apis.io/schemas/openrouteservice/openrouteservice-elevation-response/)
+- [GeoJSONIsochronesResponse](https://apis.io/schemas/openrouteservice/openrouteservice-geo-jsonisochrones-response/)
+- [GeoJSONRouteResponse](https://apis.io/schemas/openrouteservice/openrouteservice-geo-jsonroute-response/)
+- [GeocodeResponse](https://apis.io/schemas/openrouteservice/openrouteservice-geocode-response/)
+- [HealthResponse](https://apis.io/schemas/openrouteservice/openrouteservice-health-response/)
 - [OpenRouteService Isochrones Request](https://apis.io/schemas/openrouteservice/openrouteservice-isochrones-request/)
+- [JSONMatrixResponse](https://apis.io/schemas/openrouteservice/openrouteservice-jsonmatrix-response/)
+- [JSONRouteResponse](https://apis.io/schemas/openrouteservice/openrouteservice-jsonroute-response/)
 - [OpenRouteService Matrix Request](https://apis.io/schemas/openrouteservice/openrouteservice-matrix-request/)
+- [OptimizationRequest](https://apis.io/schemas/openrouteservice/openrouteservice-optimization-request/)
+- [OptimizationResponse](https://apis.io/schemas/openrouteservice/openrouteservice-optimization-response/)
+- [POIRequest](https://apis.io/schemas/openrouteservice/openrouteservice-poirequest/)
+- [POIResponse](https://apis.io/schemas/openrouteservice/openrouteservice-poiresponse/)
+- [SnappingRequest](https://apis.io/schemas/openrouteservice/openrouteservice-snapping-request/)
+- [SnappingResponse](https://apis.io/schemas/openrouteservice/openrouteservice-snapping-response/)
+- [StatusResponse](https://apis.io/schemas/openrouteservice/openrouteservice-status-response/)
 
 #### JSON-LD (1)
 
@@ -146,36 +162,51 @@ Postman and Open Collection request collections.
 - [OpenRouteService Directions POI API](https://apis.io/collections/openrouteservice/open-openrouteservice-poi-api/)
 - [OpenRouteService Directions Snapping API](https://apis.io/collections/openrouteservice/open-openrouteservice-snapping-api/)
 
-#### Governance rules (1)
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [OpenRouteService Directions Api Phrasing Overlay](https://apis.io/overlays/openrouteservice/openrouteservice-directions-api-phrasing-overlay/)
+- [OpenRouteService Elevation Api Phrasing Overlay](https://apis.io/overlays/openrouteservice/openrouteservice-elevation-api-phrasing-overlay/)
+- [OpenRouteService Geocoding Api Phrasing Overlay](https://apis.io/overlays/openrouteservice/openrouteservice-geocoding-api-phrasing-overlay/)
+- [OpenRouteService Health Api Phrasing Overlay](https://apis.io/overlays/openrouteservice/openrouteservice-health-api-phrasing-overlay/)
+- [OpenRouteService Isochrones Api Phrasing Overlay](https://apis.io/overlays/openrouteservice/openrouteservice-isochrones-api-phrasing-overlay/)
+- [OpenRouteService Matrix Api Phrasing Overlay](https://apis.io/overlays/openrouteservice/openrouteservice-matrix-api-phrasing-overlay/)
+- [OpenRouteService Optimization Api Phrasing Overlay](https://apis.io/overlays/openrouteservice/openrouteservice-optimization-api-phrasing-overlay/)
+- [OpenRouteService Poi Api Phrasing Overlay](https://apis.io/overlays/openrouteservice/openrouteservice-poi-api-phrasing-overlay/)
+- [OpenRouteService Snapping Api Phrasing Overlay](https://apis.io/overlays/openrouteservice/openrouteservice-snapping-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [OpenRouteService — jsonschema rules](https://apis.io/rules/openrouteservice/openrouteservice-jsonschema-spectral-rules/)
+- [OpenRouteService API Rules](https://apis.io/rules/openrouteservice/openrouteservice-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Openrouteservice Authentication](https://apis.io/security/openrouteservice/openrouteservice-authentication/)
-- [Openrouteservice Domain Security](https://apis.io/security/openrouteservice/openrouteservice-domain-security/)
+- [OpenRouteService Authentication](https://apis.io/security/openrouteservice/openrouteservice-authentication/)
+- [OpenRouteService Domain Security](https://apis.io/security/openrouteservice/openrouteservice-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Openrouteservice Plans Pricing](https://apis.io/plans/openrouteservice/openrouteservice-plans-pricing/)
+- [OpenRouteService Plans Pricing](https://apis.io/plans/openrouteservice/openrouteservice-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Openrouteservice Rate Limits](https://apis.io/rate-limits/openrouteservice/openrouteservice-rate-limits/)
+- [OpenRouteService Rate Limits](https://apis.io/rate-limits/openrouteservice/openrouteservice-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Openrouteservice Finops](https://apis.io/finops/openrouteservice/openrouteservice-finops/)
+- [OpenRouteService Finops](https://apis.io/finops/openrouteservice/openrouteservice-finops/)
 
 ## Where to find this API
 
@@ -183,25 +214,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://openrouteservice.org)
 - [Documentation](https://giscience.github.io/openrouteservice/)
+- [API reference](https://docs.openrouteservice.org/docs)
 - [Pricing](https://openrouteservice.org/plans/)
 - [Changelog](https://github.com/GIScience/openrouteservice/blob/main/CHANGELOG.md)
-- [Blog](https://heigit.org/category/openrouteservice/)
+- [Blog](https://heigit.org/blog/)
+- [Privacy policy](https://heigit.org/privacy-policy/)
 - [Status](https://ask.openrouteservice.org/c/announcements/)
 
 ## API Evangelist rating
 
-**Kin Score 34.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 58.2 |
+| Contract quality | 65.1 |
 | Contract governance | 9.8 |
-| Operational transparency | 36.8 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 31.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -211,8 +244,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -224,8 +257,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/openrouteservice/](https://apis.io/providers/openrouteservice/).
 
