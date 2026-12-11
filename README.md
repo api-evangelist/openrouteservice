@@ -212,10 +212,11 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://openrouteservice.org)
+- [Website](https://heigit.org)
 - [Documentation](https://giscience.github.io/openrouteservice/)
 - [API reference](https://docs.openrouteservice.org/docs)
 - [Pricing](https://openrouteservice.org/plans/)
+- [Sign up](https://account.heigit.org/signup)
 - [Changelog](https://github.com/GIScience/openrouteservice/blob/main/CHANGELOG.md)
 - [Blog](https://heigit.org/blog/)
 - [Privacy policy](https://heigit.org/privacy-policy/)
